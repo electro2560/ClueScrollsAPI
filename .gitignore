@@ -1,4 +1,14 @@
+# Maven
 /target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+/out/
+
+# Eclipse
 /.settings/
 .classpath
 .project
